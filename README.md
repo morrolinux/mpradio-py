@@ -1,6 +1,12 @@
 # mpradio-py
 Morrolinux's Pirate radio (PiFmRDS implementation with Bluetooth and mp3 support) for all Raspberry Pi models
 
+> [!WARNING]
+> **Deprecated.** mpradio-py is no longer developed. mpradio has been rewritten in Rust and lives
+> again at **[morrolinux/mpradio](https://github.com/morrolinux/mpradio)**: a ready-to-flash image
+> for every Pi (the original Pi 1 included), music from a USB stick or Bluetooth, fast boot, safe
+> to unplug, and a phone remote over Bluetooth LE. Please use and report issues there.
+
 Work in progress.
 
 The old implementation deeply relies on external services and it's not very object oriented nor flexible to changes, resulting in it being inconsistent in the user expirience across multiple devices and configurations. This project aims for a total rewrite with some structural changes to make it more modular, and try to integrate dependencies as much as possible for a better management.
